@@ -1,0 +1,581 @@
+/* ==========================================
+   Google Font
+========================================== */
+
+@import url('https://fonts.googleapis.com/css2?family=Poppins:wght@300;400;500;600;700&display=swap');
+
+/* ==========================================
+   Reset
+========================================== */
+
+*{
+    margin:0;
+    padding:0;
+    box-sizing:border-box;
+    font-family:'Poppins',sans-serif;
+}
+
+body{
+
+    min-height:100vh;
+    display:flex;
+    justify-content:center;
+    align-items:center;
+    padding:25px;
+    background:linear-gradient(135deg,#2563eb,#06b6d4);
+
+}
+
+.container{
+
+    width:100%;
+    max-width:1000px;
+
+}
+
+/* ==========================================
+   Header
+========================================== */
+
+.header{
+
+    text-align:center;
+    margin-bottom:25px;
+    color:white;
+
+}
+
+.header h1{
+
+    font-size:38px;
+    font-weight:700;
+    margin-bottom:8px;
+
+}
+
+.header p{
+
+    font-size:16px;
+    opacity:.9;
+
+}
+
+/* ==========================================
+   Cards
+========================================== */
+
+.task-card,
+.manager-card{
+
+    background:white;
+    border-radius:22px;
+    padding:28px;
+    box-shadow:0 15px 35px rgba(0,0,0,.15);
+    margin-bottom:25px;
+
+}
+
+.task-card h2{
+
+    text-align:center;
+    color:#1e293b;
+    margin-bottom:20px;
+
+}
+
+/* ==========================================
+   Input Section
+========================================== */
+
+.full-input{
+
+    margin-bottom:18px;
+
+}
+
+.full-input input{
+
+    width:100%;
+
+}
+
+.input-row{
+
+    display:grid;
+    grid-template-columns:1fr 1fr 1.2fr;
+    gap:15px;
+    margin-bottom:22px;
+
+}
+
+.full-input input,
+.input-row input,
+.input-row select,
+.search-section input{
+
+    width:100%;
+    padding:14px 16px;
+    border:1px solid #d1d5db;
+    border-radius:14px;
+    outline:none;
+    font-size:15px;
+    transition:.3s;
+
+}
+
+.full-input input:focus,
+.input-row input:focus,
+.input-row select:focus,
+.search-section input:focus{
+
+    border-color:#2563eb;
+    box-shadow:0 0 10px rgba(37,99,235,.25);
+
+}
+
+/* ==========================================
+   Add Button
+========================================== */
+
+.button-area{
+
+    display:flex;
+    justify-content:center;
+
+}
+
+#addTaskBtn{
+
+    width:220px;
+    height:55px;
+    border:none;
+    border-radius:30px;
+    background:#2563eb;
+    color:white;
+    font-size:17px;
+    font-weight:600;
+    cursor:pointer;
+    transition:.3s;
+
+}
+
+#addTaskBtn:hover{
+
+    background:#1d4ed8;
+    transform:translateY(-3px);
+    box-shadow:0 10px 20px rgba(37,99,235,.35);
+
+}
+
+/* ==========================================
+   Search
+========================================== */
+
+.search-section{
+
+    margin-bottom:20px;
+
+}
+
+.search-section input{
+
+    background:#f8fafc;
+
+}
+
+/* ==========================================
+   Filter Buttons
+========================================== */
+
+.filter-section{
+
+    display:flex;
+    justify-content:center;
+    gap:15px;
+    flex-wrap:wrap;
+    margin-bottom:25px;
+
+}
+
+.filter-btn{
+
+    border:none;
+    background:#e5e7eb;
+    color:#374151;
+    padding:10px 24px;
+    border-radius:25px;
+    cursor:pointer;
+    font-size:15px;
+    font-weight:500;
+    transition:.3s;
+
+}
+
+.filter-btn:hover,
+.filter-btn.active{
+
+    background:#2563eb;
+    color:white;
+
+}
+
+/* ==========================================
+   Statistics
+========================================== */
+
+.task-stats{
+
+    display:grid;
+    grid-template-columns:repeat(3,1fr);
+    gap:18px;
+    margin-bottom:25px;
+
+}
+
+.stat-box{
+
+    background:#f8fafc;
+    padding:20px;
+    border-radius:18px;
+    text-align:center;
+    transition:.3s;
+
+}
+
+.stat-box:hover{
+
+    transform:translateY(-5px);
+    box-shadow:0 10px 20px rgba(0,0,0,.12);
+
+}
+
+.stat-box h3{
+
+    color:#2563eb;
+    font-size:32px;
+    margin-bottom:5px;
+
+}
+
+.stat-box p{
+
+    color:#64748b;
+
+}
+/* ==========================================
+   Task List
+========================================== */
+
+.task-list-section{
+
+    min-height:150px;
+
+}
+
+#taskList{
+
+    list-style:none;
+
+}
+
+.task-item{
+
+    background:#f8fafc;
+    border-left:6px solid #2563eb;
+    border-radius:18px;
+    padding:18px;
+    margin-bottom:18px;
+    transition:.3s;
+    animation:fadeIn .4s ease;
+
+}
+
+.task-item:hover{
+
+    transform:translateY(-3px);
+    box-shadow:0 10px 20px rgba(0,0,0,.12);
+
+}
+
+/* ==========================================
+   Task Content
+========================================== */
+
+.task-content{
+
+    display:flex;
+    justify-content:space-between;
+    align-items:center;
+    gap:15px;
+
+}
+
+.task-details{
+
+    flex:1;
+
+}
+
+.task-details h3{
+
+    color:#1e293b;
+    font-size:20px;
+    margin-bottom:10px;
+
+}
+
+.task-details p{
+
+    color:#64748b;
+    margin:5px 0;
+    font-size:15px;
+
+}
+
+.completed{
+
+    text-decoration:line-through;
+    color:#94a3b8;
+    opacity:.7;
+
+}
+
+/* ==========================================
+   Priority Badge
+========================================== */
+
+.high,
+.medium,
+.low{
+
+    color:white;
+    padding:5px 12px;
+    border-radius:20px;
+    font-size:12px;
+    font-weight:600;
+
+}
+
+.high{
+
+    background:#ef4444;
+
+}
+
+.medium{
+
+    background:#f59e0b;
+
+}
+
+.low{
+
+    background:#10b981;
+
+}
+
+/* ==========================================
+   Task Buttons
+========================================== */
+
+.task-buttons{
+
+    display:flex;
+    gap:8px;
+    flex-wrap:wrap;
+
+}
+
+.task-buttons button{
+
+    border:none;
+    padding:9px 14px;
+    color:white;
+    border-radius:10px;
+    cursor:pointer;
+    font-size:14px;
+    font-weight:500;
+    transition:.3s;
+
+}
+
+.task-buttons button:nth-child(1){
+
+    background:#10b981;
+
+}
+
+.task-buttons button:nth-child(2){
+
+    background:#f59e0b;
+
+}
+
+.task-buttons button:nth-child(3){
+
+    background:#ef4444;
+
+}
+
+.task-buttons button:hover{
+
+    transform:translateY(-2px);
+
+}
+
+/* ==========================================
+   Empty Message
+========================================== */
+
+#emptyMessage{
+
+    text-align:center;
+    color:#94a3b8;
+    padding:35px;
+    font-size:16px;
+
+}
+
+/* ==========================================
+   Footer
+========================================== */
+
+footer{
+
+    text-align:center;
+    color:white;
+    font-size:15px;
+    margin-top:10px;
+
+}
+
+footer strong{
+
+    color:#ffffff;
+
+}
+
+/* ==========================================
+   Scrollbar
+========================================== */
+
+::-webkit-scrollbar{
+
+    width:8px;
+
+}
+
+::-webkit-scrollbar-track{
+
+    background:#e5e7eb;
+
+}
+
+::-webkit-scrollbar-thumb{
+
+    background:#2563eb;
+    border-radius:10px;
+
+}
+
+::-webkit-scrollbar-thumb:hover{
+
+    background:#1d4ed8;
+
+}
+
+/* ==========================================
+   Animation
+========================================== */
+
+@keyframes fadeIn{
+
+    from{
+
+        opacity:0;
+        transform:translateY(20px);
+
+    }
+
+    to{
+
+        opacity:1;
+        transform:translateY(0);
+
+    }
+
+}
+
+/* ==========================================
+   Responsive
+========================================== */
+
+@media(max-width:768px){
+
+    .task-card,
+    .manager-card{
+
+        padding:20px;
+
+    }
+
+    .input-row{
+
+        grid-template-columns:1fr;
+
+    }
+
+    .task-stats{
+
+        grid-template-columns:1fr;
+
+    }
+
+    .task-content{
+
+        flex-direction:column;
+        align-items:flex-start;
+
+    }
+
+    .task-buttons{
+
+        width:100%;
+
+    }
+
+    .task-buttons button{
+
+        flex:1;
+
+    }
+
+}
+
+@media(max-width:480px){
+
+    body{
+
+        padding:15px;
+
+    }
+
+    .header h1{
+
+        font-size:30px;
+
+    }
+
+    .header p{
+
+        font-size:14px;
+
+    }
+
+    #addTaskBtn{
+
+        width:100%;
+
+    }
+
+}
